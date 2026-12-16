@@ -39,3 +39,5 @@ logs/
 .DS_Store
 Thumbs.db
 Desktop.ini
+# Maven wrapper downloads
+backend/.maven/
